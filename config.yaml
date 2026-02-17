@@ -1,0 +1,7 @@
+data_paths:
+  backlog_os: "data/raw/backlog/"
+  solicitacoes_ss: "data/raw/solicitacoes_ss/"
+  processed: "data/processed/"
+  warehouse: "data/warehouse/"
+
+log_path: "logs/pipeline.log"
